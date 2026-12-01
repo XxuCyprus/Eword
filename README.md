@@ -172,5 +172,5 @@ Eword/
 ---
 
 <p align="center">
-  <sub>Made by <a href="https://github.com/XxuCyprus">Lnaaa</a></sub>
+  <sub>Made by <a href="https://github.com/XxuCyprus">LunaX</a></sub>
 </p>
